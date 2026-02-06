@@ -1,0 +1,221 @@
+{
+    "metadata": {
+      "version": "1.0.0",
+      "lastUpdated": "2026-02-04T00:00:00Z",
+      "totalSchemes": 15
+    },
+    "schemes": [
+      {
+        "id": "SCH001",
+        "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+        "category": "Agriculture",
+        "description": "Direct income support to farmers with cultivable land",
+        "benefits": "₹6,000 per year in three equal installments",
+        "eligibility": {
+          "occupation": ["farmer", "agriculture"],
+          "landOwnership": true,
+          "excludedCategories": ["institutional landholders", "government employees"]
+        },
+        "documents": ["Aadhaar Card", "Land Records", "Bank Account Details"],
+        "keywords": ["farmer", "agriculture", "income support", "land"]
+      },
+      {
+        "id": "SCH002",
+        "name": "National Scholarship Portal - Merit Scholarships",
+        "category": "Education",
+        "description": "Scholarships for meritorious students from economically weaker sections",
+        "benefits": "₹10,000 - ₹20,000 per year based on course",
+        "eligibility": {
+          "ageRange": [10, 30],
+          "occupation": ["student"],
+          "incomeLimit": 600000,
+          "academicCriteria": "60% marks in previous exam"
+        },
+        "documents": ["Income Certificate", "Mark Sheets", "Bank Details", "Aadhaar"],
+        "keywords": ["student", "scholarship", "education", "merit", "study"]
+      },
+      {
+        "id": "SCH003",
+        "name": "Mudra Loan Scheme",
+        "category": "Business & Entrepreneurship",
+        "description": "Loans for micro and small business enterprises",
+        "benefits": "Loans up to ₹10 lakhs with low interest rates",
+        "eligibility": {
+          "occupation": ["entrepreneur", "business owner", "self-employed"],
+          "businessType": ["manufacturing", "trading", "services"],
+          "excludedSectors": ["agricultural activities"]
+        },
+        "documents": ["Business Plan", "Identity Proof", "Address Proof", "Bank Statements"],
+        "keywords": ["business", "loan", "entrepreneur", "startup", "self-employed"]
+      },
+      {
+        "id": "SCH004",
+        "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+        "category": "Health",
+        "description": "Health insurance for economically vulnerable families",
+        "benefits": "Health coverage up to ₹5 lakhs per family per year",
+        "eligibility": {
+          "incomeLimit": 500000,
+          "targetGroup": ["economically weaker sections", "rural families", "urban poor"]
+        },
+        "documents": ["Ration Card", "Aadhaar Card", "Income Certificate"],
+        "keywords": ["health", "insurance", "medical", "hospital", "treatment"]
+      },
+      {
+        "id": "SCH005",
+        "name": "Stand Up India Scheme",
+        "category": "Women Empowerment",
+        "description": "Loans for women and SC/ST entrepreneurs",
+        "benefits": "Bank loans between ₹10 lakhs to ₹1 crore",
+        "eligibility": {
+          "gender": ["female"],
+          "ageRange": [18, 65],
+          "businessType": ["manufacturing", "services", "trading"],
+          "newEnterprise": true
+        },
+        "documents": ["Business Plan", "Project Report", "Identity Proof", "Caste Certificate (if applicable)"],
+        "keywords": ["women", "entrepreneur", "business", "loan", "female", "startup"]
+      },
+      {
+        "id": "SCH006",
+        "name": "Pradhan Mantri Awas Yojana (Urban)",
+        "category": "Housing",
+        "description": "Affordable housing for urban poor and EWS/LIG",
+        "benefits": "Subsidy on home loans, direct assistance for house construction",
+        "eligibility": {
+          "location": ["urban"],
+          "incomeLimit": 1800000,
+          "targetGroup": ["EWS", "LIG", "MIG"],
+          "homeOwnership": false
+        },
+        "documents": ["Income Certificate", "Identity Proof", "Address Proof", "Property Documents"],
+        "keywords": ["housing", "home", "urban", "house", "shelter", "property"]
+      },
+      {
+        "id": "SCH007",
+        "name": "Pradhan Mantri Awas Yojana (Rural)",
+        "category": "Housing",
+        "description": "Housing assistance for rural homeless and inadequate housing",
+        "benefits": "₹1.2 lakhs for plain areas, ₹1.3 lakhs for hilly areas",
+        "eligibility": {
+          "location": ["rural"],
+          "targetGroup": ["homeless", "inadequate housing"],
+          "landOwnership": true
+        },
+        "documents": ["BPL Certificate", "Land Documents", "Aadhaar Card", "Bank Details"],
+        "keywords": ["housing", "rural", "village", "home", "construction"]
+      },
+      {
+        "id": "SCH008",
+        "name": "National Apprenticeship Promotion Scheme",
+        "category": "Skill Development",
+        "description": "Financial incentives for apprenticeship training",
+        "benefits": "Stipend support and training for skill development",
+        "eligibility": {
+          "ageRange": [14, 35],
+          "occupation": ["student", "unemployed", "job seeker"],
+          "educationLevel": ["8th pass", "10th pass", "12th pass", "graduate"]
+        },
+        "documents": ["Educational Certificates", "Aadhaar Card", "Bank Details"],
+        "keywords": ["apprenticeship", "training", "skill", "job", "employment", "youth"]
+      },
+      {
+        "id": "SCH009",
+        "name": "Kisan Credit Card",
+        "category": "Agriculture",
+        "description": "Credit facility for farmers for agricultural needs",
+        "benefits": "Flexible credit limit, low interest rates, insurance coverage",
+        "eligibility": {
+          "occupation": ["farmer", "agriculture"],
+          "landOwnership": true
+        },
+        "documents": ["Land Records", "Identity Proof", "Address Proof"],
+        "keywords": ["farmer", "credit", "agriculture", "loan", "farming"]
+      },
+      {
+        "id": "SCH010",
+        "name": "Sukanya Samriddhi Yojana",
+        "category": "Women & Child Welfare",
+        "description": "Savings scheme for girl child education and marriage",
+        "benefits": "High interest rate, tax benefits, guaranteed returns",
+        "eligibility": {
+          "gender": ["female"],
+          "ageRange": [0, 10],
+          "targetGroup": ["girl child"]
+        },
+        "documents": ["Birth Certificate", "Parent's Identity Proof", "Address Proof"],
+        "keywords": ["girl child", "daughter", "savings", "education", "marriage", "investment"]
+      },
+      {
+        "id": "SCH011",
+        "name": "PM SVANidhi Scheme",
+        "category": "Urban Poor",
+        "description": "Micro-credit facility for street vendors",
+        "benefits": "Collateral-free loans up to ₹10,000",
+        "eligibility": {
+          "occupation": ["street vendor", "hawker"],
+          "location": ["urban"],
+          "vendingCertificate": true
+        },
+        "documents": ["Vending Certificate", "Aadhaar Card", "Bank Details"],
+        "keywords": ["street vendor", "hawker", "small business", "urban", "loan"]
+      },
+      {
+        "id": "SCH012",
+        "name": "Atal Pension Yojana",
+        "category": "Pension & Social Security",
+        "description": "Pension scheme for unorganized sector workers",
+        "benefits": "Guaranteed pension of ₹1,000 to ₹5,000 per month after 60",
+        "eligibility": {
+          "ageRange": [18, 40],
+          "occupation": ["unorganized worker", "self-employed"],
+          "bankAccount": true
+        },
+        "documents": ["Aadhaar Card", "Bank Account Details", "Mobile Number"],
+        "keywords": ["pension", "retirement", "old age", "savings", "worker"]
+      },
+      {
+        "id": "SCH013",
+        "name": "National Rural Livelihood Mission",
+        "category": "Rural Development",
+        "description": "Poverty alleviation through rural self-employment",
+        "benefits": "Interest subsidy on loans, capacity building, skill training",
+        "eligibility": {
+          "location": ["rural"],
+          "targetGroup": ["BPL families", "rural poor"],
+          "incomeLimit": 400000
+        },
+        "documents": ["BPL Certificate", "Identity Proof", "Address Proof"],
+        "keywords": ["rural", "livelihood", "employment", "self-help", "poverty"]
+      },
+      {
+        "id": "SCH014",
+        "name": "Beti Bachao Beti Padhao",
+        "category": "Women & Child Welfare",
+        "description": "Initiative for girl child welfare and education",
+        "benefits": "Awareness programs, educational support, prevention of gender discrimination",
+        "eligibility": {
+          "gender": ["female"],
+          "ageRange": [0, 18],
+          "targetGroup": ["girl child", "parents of girl child"]
+        },
+        "documents": ["Birth Certificate", "School Enrollment Proof"],
+        "keywords": ["girl child", "daughter", "education", "women empowerment", "gender equality"]
+      },
+      {
+        "id": "SCH015",
+        "name": "Pradhan Mantri Matru Vandana Yojana",
+        "category": "Women & Child Welfare",
+        "description": "Maternity benefit for pregnant and lactating women",
+        "benefits": "Cash incentive of ₹5,000 in three installments",
+        "eligibility": {
+          "gender": ["female"],
+          "ageRange": [18, 50],
+          "targetGroup": ["pregnant women", "lactating mothers"],
+          "firstChild": true
+        },
+        "documents": ["Pregnancy Certificate", "Aadhaar Card", "Bank Details", "MCP Card"],
+        "keywords": ["pregnancy", "maternity", "mother", "baby", "women", "health"]
+      }
+    ]
+  }

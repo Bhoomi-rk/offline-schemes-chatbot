@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government Schemes Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏛️ Government Schemes Assistant</h1>
+            <div class="status-bar">
+                <span id="connection-status" class="status online">● Online</span>
+                <span id="schemes-count">Loading schemes...</span>
+            </div>
+        </header>
+
+        <div class="chat-container" id="chat-container">
+            <div class="welcome-message">
+                <h2>Welcome! 👋</h2>
+                <p>I'll help you find government schemes you're eligible for.</p>
+                <p>Tell me about yourself - your age, occupation, income, location, and what kind of support you need.</p>
+            </div>
+        </div>
+
+        <div class="input-container">
+            <input 
+                type="text" 
+                id="user-input" 
+                placeholder="Describe your situation (e.g., I'm a 25-year-old farmer from rural area...)"
+                autocomplete="off"
+            />
+            <button id="send-btn">Send</button>
+        </div>
+
+        <div class="quick-questions">
+            <p>Quick questions:</p>
+            <button class="quick-btn" data-question="I'm a student looking for scholarship">Student scholarships</button>
+            <button class="quick-btn" data-question="I'm a farmer needing agricultural support">Farmer support</button>
+            <button class="quick-btn" data-question="I'm a woman entrepreneur starting a business">Women entrepreneur</button>
+            <button class="quick-btn" data-question="Show me all available schemes">All schemes</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>
