@@ -14,9 +14,4 @@ desktop.ini
 *.log
 *.tmp
 .cache/
-
-# Optional: uncomment if you add Node/npm later
-# node_modules/
-# npm-debug.log*
-# .env
-# .env.local
+data/schemes.json
